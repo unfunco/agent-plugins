@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.1](https://github.com/unfunco/agent-plugins/compare/v0.1.0...v0.1.1) (2027-01-01)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#11](https://github.com/unfunco/agent-plugins/issues/11)) ([7ea609e](https://github.com/unfunco/agent-plugins/commit/7ea609e19b175147b5b5a3520fee32c33c797cbe))
+* Standardise Dependabot configuration ([#13](https://github.com/unfunco/agent-plugins/issues/13)) ([e6f3b9b](https://github.com/unfunco/agent-plugins/commit/e6f3b9bfc7c374d84a290df1be12fd7b41cceaf9))
+
+
+### 🧹 Miscellaneous
+
+* Standardise changelog emoji sections ([#9](https://github.com/unfunco/agent-plugins/issues/9)) ([1521e12](https://github.com/unfunco/agent-plugins/commit/1521e12f8461d7ff9635681c3af80c0678042a61))
+* Upgrade unfunco/meta workflows to v0.4.2 ([#12](https://github.com/unfunco/agent-plugins/issues/12)) ([136e5de](https://github.com/unfunco/agent-plugins/commit/136e5de0572375632b3991da6c08d17fbe2896a9))
+
 ## 0.1.0 (2026-11-12)
 
 
